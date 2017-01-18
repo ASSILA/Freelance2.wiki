@@ -8,6 +8,3 @@ Le projet consiste à :
 * Permettre Job-Owner de publier son projet afin de facilité la recherche les personnes experts.
 * Permettre Job-Owner de parcourir les profils des Freelancer, comparer les propositions, sélectionner la meilleure et attribuer leur projet au Freelancer choisi.
 * Donner à l'administrateur la gestion des comptes Freelancer et Job-Owner ainsi que la liste des projets et les affectations de projets. Il peut activer ou ajouter ou supprimer n’importe qu’elle compte.
-## 2.Les écrans principaux:
-### 2.1.Accueil
-![](https://www.dropbox.com/s/tj5upy0ibfdm55a/accuil.PNG?dl=0)
